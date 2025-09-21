@@ -1,0 +1,14 @@
+[package]
+name = "kshttp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+time = { version = "0.3.41", optional = true }
+
+[features]
+default = [ "date" ]
+date = [ "dep:time" ]
+
+[profile.dev]
+incremental = true
